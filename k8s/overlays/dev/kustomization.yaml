@@ -6,4 +6,4 @@ resources:
 images:
   - name: ghcr.io/phong02032006/notes-api
     newName: ghcr.io/phong02032006/notes-api
-    newTag: latest   # GitHub Actions cập nhật dòng này sau mỗi lần build
+    newTag: sha-512d00f
