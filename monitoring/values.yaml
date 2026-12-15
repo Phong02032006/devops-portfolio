@@ -1,0 +1,11 @@
+# Cấu hình gọn nhẹ cho kube-prometheus-stack chạy trên laptop
+grafana:
+  adminPassword: admin   # chỉ dùng local, đổi nếu chạy ở nơi khác
+prometheus:
+  prometheusSpec:
+    retention: 2d
+    serviceMonitorSelectorNilUsesHelmValues: false
+    resources:
+      requests: { cpu: 100m, memory: 256Mi }
+alertmanager:
+  enabled: false

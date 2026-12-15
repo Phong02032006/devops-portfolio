@@ -1,0 +1,7 @@
+.git
+terraform
+k8s
+argocd
+monitoring
+**/__pycache__
+**/.pytest_cache

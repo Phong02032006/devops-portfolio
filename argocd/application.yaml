@@ -1,0 +1,21 @@
+# ArgoCD theo dõi thư mục k8s/overlays/dev trong repo và tự đồng bộ vào cluster
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: notes-api
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/phong02032006/devops-portfolio.git
+    targetRevision: main
+    path: k8s/overlays/dev
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: notes
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

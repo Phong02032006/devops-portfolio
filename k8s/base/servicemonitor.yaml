@@ -1,0 +1,14 @@
+# Báo cho Prometheus biết cần scrape /metrics của app
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: notes-api
+  labels:
+    release: monitoring   # khớp với tên helm release của kube-prometheus-stack
+spec:
+  selector:
+    matchLabels: { app: notes-api }
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 15s

@@ -1,0 +1,2 @@
+# Copy thành terraform.tfvars rồi sửa email (file này đã được .gitignore)
+budget_email = "ban@example.com"

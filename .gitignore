@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+# Terraform: KHÔNG commit state và biến bí mật
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/*.tfvars
+terraform/build/
+.ruff_cache/
